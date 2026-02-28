@@ -10,7 +10,7 @@
 
 terraform {
   backend "s3" {
-    bucket = "aws-devops-testbucket-26"
+    bucket = "aws-devops-testbucket-26-dev"
     key    = "terraformstates/dev.tfstate"
     region = "us-east-1"
   }
